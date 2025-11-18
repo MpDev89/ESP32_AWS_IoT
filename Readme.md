@@ -65,8 +65,8 @@ cd project-name
 Before lunching application, Iot AWS code need to be configured.
 The following source files shall be modified with your own sensible data:
 - Insert your certificate in "tls_certificate.h", replace line that start with "ADD_YOUR..." with your data.
-- Add your ssid and password in "wifi_net.cpp" file
-- Replace aws_endpoint in "mqtt_net.cpp" file with your data.
+- Add your ssid and password variables in "wifi_net.cpp" file
+- Replace aws_endpoint variable in "mqtt_net.cpp" file with your data.
 
 With these modifications, flash code in ESP32 and open the serial monitor.
 The system will acquire sensor data (simulated with potentiometer) and manage the led each one second meanwhile JSON data will be transmitted to AWS each 5sec.
